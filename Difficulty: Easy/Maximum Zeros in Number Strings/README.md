@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/maximum-number-of-zeroes4048/1?source=explore">Maximum Zeros in Number Strings</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given an array <strong>arr[]</strong> of strings where every string represents an integer, the task is to find the number that has the maximum number of zeroes. If there are no zeroes then print <strong>-1</strong>.</span></p><p><span style="font-size: 18px;"><strong>Note: </strong>If there are multiple numbers with the same (max) number of zeroes then print the Maximum number among them.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = ["10", "20", "3000", "9999", "200"]
+<strong>Output:</strong> 3000
+<strong>Explanation</strong>: 3000 contains 3 zeros in it.
+</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = ["1", "2", "3", "4"]
+<strong>Output: </strong>-1
+<strong>Explanation:</strong> No zero present.</span></pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Oracle</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Arrays</code>&nbsp;
