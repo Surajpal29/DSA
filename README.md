@@ -124,6 +124,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0567-permutation-in-string](https://github.com/Surajpal29/DSA/tree/master/0567-permutation-in-string) |
 | [1923-sentence-similarity-iii](https://github.com/Surajpal29/DSA/tree/master/1923-sentence-similarity-iii) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/Surajpal29/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
+| [3894-traffic-signal-color](https://github.com/Surajpal29/DSA/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -179,6 +180,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/Surajpal29/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 | [3842-toggle-light-bulbs](https://github.com/Surajpal29/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Surajpal29/DSA/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -216,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0486-predict-the-winner](https://github.com/Surajpal29/DSA/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Surajpal29/DSA/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Surajpal29/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/Surajpal29/DSA/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
