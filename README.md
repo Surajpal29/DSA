@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Surajpal29/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Surajpal29/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Surajpal29/DSA/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/Surajpal29/DSA/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Surajpal29/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Surajpal29/DSA/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/Surajpal29/DSA/tree/master/0274-h-index) |
@@ -191,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Surajpal29/DSA/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/Surajpal29/DSA/tree/master/0136-single-number) |
 ## Math
 |  |
 | ------- |
