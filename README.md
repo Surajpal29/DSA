@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Surajpal29/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Surajpal29/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Surajpal29/DSA/tree/master/0018-4sum) |
 | [0045-jump-game-ii](https://github.com/Surajpal29/DSA/tree/master/0045-jump-game-ii) |
@@ -50,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Surajpal29/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Surajpal29/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Surajpal29/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Surajpal29/DSA/tree/master/0075-sort-colors) |
@@ -92,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Surajpal29/DSA/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Surajpal29/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Surajpal29/DSA/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Surajpal29/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
