@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0053-maximum-subarray](https://github.com/Surajpal29/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Surajpal29/DSA/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Surajpal29/DSA/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/Surajpal29/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Surajpal29/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Surajpal29/DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Surajpal29/DSA/tree/master/0088-merge-sorted-array) |
@@ -132,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Surajpal29/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Surajpal29/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Surajpal29/DSA/tree/master/0217-contains-duplicate) |
 | [0567-permutation-in-string](https://github.com/Surajpal29/DSA/tree/master/0567-permutation-in-string) |
@@ -258,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Surajpal29/DSA/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/Surajpal29/DSA/tree/master/0073-set-matrix-zeroes) |
 | [1254-number-of-closed-islands](https://github.com/Surajpal29/DSA/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Surajpal29/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Boyer–Moore Majority Vote Algorithm
