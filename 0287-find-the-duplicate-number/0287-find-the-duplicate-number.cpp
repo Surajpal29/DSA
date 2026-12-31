@@ -1,23 +1,14 @@
 class Solution {
 public:
-    
-
     int findDuplicate(vector<int>& nums) {
-        int l=1,r=nums.size()-1;
-        int cnt;
-        while(r>=l){
-            int mid=l+(r-l)/2;
-            cnt=0;
-            for(int n:nums){
-                if(n<=mid)
-                ++cnt;
-            }
-            if(cnt<=mid){
-                l=mid+1;
-            }else{
-                r=mid-1;
-            }
+        int n=nums.size();
+        vector<bool>ispresent(n+1,0);
+
+        for(int i=0;i<n;i++){
+            if( ispresent[nums[i]]==1) return nums[i];
+
+            ispresent[nums[i]]=1;
         }
-        return l;
+        return 0;
     }
 };
