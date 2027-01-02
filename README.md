@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Surajpal29/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Surajpal29/DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Surajpal29/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Surajpal29/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Surajpal29/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Surajpal29/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Surajpal29/DSA/tree/master/0055-jump-game) |
@@ -60,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Surajpal29/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Surajpal29/DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Surajpal29/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Surajpal29/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Surajpal29/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Surajpal29/DSA/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Surajpal29/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -89,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Surajpal29/DSA/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Surajpal29/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Surajpal29/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Surajpal29/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Surajpal29/DSA/tree/master/0055-jump-game) |
@@ -186,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Surajpal29/DSA/tree/master/0042-trapping-rain-water) |
 | [1002-maximum-width-ramp](https://github.com/Surajpal29/DSA/tree/master/1002-maximum-width-ramp) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/Surajpal29/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Simulation
@@ -197,6 +201,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Surajpal29/DSA/tree/master/0042-trapping-rain-water) |
 | [1002-maximum-width-ramp](https://github.com/Surajpal29/DSA/tree/master/1002-maximum-width-ramp) |
 ## Tree
 |  |
