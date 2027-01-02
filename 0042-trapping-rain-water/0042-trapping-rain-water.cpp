@@ -2,20 +2,22 @@ class Solution {
 public:
     int trap(vector<int>& height) {
         int n=height.size();
-        vector<int>leftmax(n,0),rightmax(n,0);
-        leftmax[0]=height[0];
-        rightmax[n-1]=height[n-1];
+       int ans=0;
+       int leftmax=0,rightmax=0;
+       int left=0,right=n-1;
 
-        for(int i=1;i<n;i++){
-            leftmax[i]=max(leftmax[i-1],height[i]);
-            rightmax[n-i-1]=max(rightmax[n-i],height[n-i-1]);
-        }
+       while(left<right){
+        leftmax=max(leftmax,height[left]);
+        rightmax=max(rightmax,height[right]);
 
-        int ans=0;
-        
-        for(int i=0;i<n;i++){
-            ans+=min(leftmax[i],rightmax[i])-height[i];
+        if(leftmax<rightmax){
+            ans+=leftmax-height[left];
+            left++;
+        }else{
+            ans+=rightmax-height[right];
+            right--;
         }
-        return ans;
+       }
+       return ans;
     }
 };
